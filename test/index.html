@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="pt-BR">
+<head> 
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Combate a Fake News</title>
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sidebar overlay (mobile/desktop) -->
+  <div id="overlay" class="overlay" aria-hidden="true"></div>
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="sidebar closed" aria-labelledby="menu-label" role="navigation">
+    <div class="sidebar-top">
+      <div class="brand" id="menu-label">
+        <div class="logo-shield" aria-hidden="true">🔰</div>
+        <div>
+          <div class="brand-title">Combate a Fake News</div>
+          <div class="brand-sub">Protegendo a verdade</div>
+        </div>
+      </div>
+      <button id="closeSidebar" class="icon-btn" aria-label="Fechar menu">✕</button>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Navegação principal">
+      <button onclick="scrollToSection('hero')">Home</button>
+      <button onclick="scrollToSection('verificar')">Verificar Fontes</button>
+      <button onclick="scrollToSection('boas-praticas')">Boas Práticas</button>
+      <button onclick="scrollToSection('exemplos')">Exemplos</button>
+      <button onclick="scrollToSection('ferramentas')">Ferramentas</button>
+      <button onclick="scrollToSection('sobre')">Sobre Nós</button>
+    </nav>
+
+    <div class="sidebar-tip">
+      💡 <strong>Dica:</strong> verifique múltiplas fontes antes de compartilhar.
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="app">
+    <header class="header" role="banner">
+      <div class="header-left">
+        <button id="openSidebar" class="icon-btn" aria-label="Abrir menu">☰</button>
+        <div class="small-brand" aria-hidden="true">
+          <div class="logo-shield small">🔰</div>
+          <div class="brand-title small">Combate a Fake News</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="content" role="main">
+      <!-- HERO -->
+      <section id="hero" class="hero section" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+          <div class="badge">✨ Educação Digital para Todos</div>
+          <h1 id="hero-title" class="hero-title">
+            Combata <span class="gradient-text">Fake News</span> com
+            <br>
+            <span class="gradient-text">Informações Confiáveis!</span>
+          </h1>
+          <p class="hero-sub">Aqui você aprende a identificar e evitar notícias falsas. Veja como verificar as fontes, analisar imagens e checar contas antes de compartilhar.</p>
+
+          <div class="hero-actions">
+            <button class="btn primary" onclick="scrollToSection('verificar')">
+              🔍 Saiba Como Verificar
+            </button>
+            <button class="btn outline" onclick="scrollToSection('exemplos')">
+              👁️ Ver Exemplos
+            </button>
+          </div>
+
+          <div class="stats-grid" aria-hidden="false">
+            <div class="stat card glass" aria-label="Estatística: 67 por cento">
+              <div class="stat-icon">👥</div>
+              <div class="stat-number" data-target="67">0</div>
+              <div class="stat-text">Já compartilhou fake news</div>
+            </div>
+            <div class="stat card glass" aria-label="Estatística: 3x">
+              <div class="stat-icon">📈</div>
+              <div class="stat-number" data-target="3">0</div>
+              <div class="stat-text"><small>Mais rápido que a verdade</small></div>
+            </div>
+            <div class="stat card glass" aria-label="Estatística: 80 por cento">
+              <div class="stat-icon">⚠️</div>
+              <div class="stat-number" data-target="80">0</div>
+              <div class="stat-text">Não verifica fontes</div>
+            </div>
+            <div class="stat card glass" aria-label="Estatística: 95 por cento">
+              <div class="stat-icon">🛡️</div>
+              <div class="stat-number" data-target="95">0</div>
+              <div class="stat-text">Eficácia da verificação</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VERIFICAR -->
+      <section id="verificar" class="section" aria-labelledby="verificar-title">
+        <div class="container">
+          <div class="centered">
+            <div class="mini-badge">🔎 Verificação de Fontes</div>
+            <h2 id="verificar-title" class="section-title">Como Verificar se uma Notícia é <span class="gradient-text">Verdadeira</span></h2>
+            <p class="lead">Siga estes passos práticos — fáceis de aplicar no dia a dia.</p>
+          </div>
+
+          <div class="cards-row">
+            <article class="card glass reveal" aria-labelledby="step-1">
+              <div class="card-icon circle purple">🔎</div>
+              <h3 id="step-1">1. Pesquise a Fonte Original</h3>
+              <p>Procure a publicação original. Pergunte-se: o site é conhecido? A notícia tem autor, data e contato? Busque outros veículos que repercutiram.</p>
+            </article>
+
+            <article class="card glass reveal" aria-labelledby="step-2">
+              <div class="card-icon circle orange">✔️</div>
+              <h3 id="step-2">2. Compare com Fontes Confiáveis</h3>
+              <p>Cheque se grandes veículos e agências de fact-checking publicaram sobre o mesmo assunto. Se só aparece em perfis desconhecidos, cuidado.</p>
+            </article>
+
+            <article class="card glass reveal" aria-labelledby="step-3">
+              <div class="card-icon circle blue">⚠️</div>
+              <h3 id="step-3">3. Desconfie de Sensacionalismo</h3>
+              <p>Manchetes em CAPS, promessas de cura instantânea, acusações sem provas e chamadas emocionais são sinais de alerta.</p>
+            </article>
+
+            <article class="card glass reveal" aria-labelledby="step-4">
+              <div class="card-icon circle yellow">🛡️</div>
+              <h3 id="step-4">4. Use Ferramentas de Checagem</h3>
+              <p>Use Aos Fatos, Agência Lupa, E-farsas, Boatos.org e checadores internacionais (Snopes, FactCheck). Veja também relatórios oficiais de órgãos competentes.</p>
+            </article>
+          </div>
+
+          <!-- Exemplo comparativo -->
+          <div class="compare glass reveal example-compare" role="region" aria-label="Exemplo de verificação">
+            <div class="compare-left" aria-hidden="false">
+              <div class="compare-label red">❌ Fake News</div>
+              <h4>"VACINA CAUSA AUTISMO: ESTUDO COMPROVA!"</h4>
+              <ul>
+                <li>Manchete sensacionalista em CAPS LOCK</li>
+                <li>Sem referência a artigo científico</li>
+                <li>Compartilhada por perfis e grupos sem credibilidade</li>
+              </ul>
+              <p class="small-muted"><strong>Como checar:</strong> busque o estudo citado, procure autores, revista científica e reações de especialistas.</p>
+            </div>
+            <div class="compare-right" aria-hidden="false">
+              <div class="compare-label green">✔️ Informação Verificada</div>
+              <h4>Vacinas são seguras e não causam autismo</h4>
+              <ul>
+                <li>Confirmado por OMS, Anvisa e estudos revisados por pares</li>
+                <li>Metanálises com milhares de participantes</li>
+                <li>Verificado por agências de fact-checking</li>
+              </ul>
+              <p class="small-muted"><strong>Resultado:</strong> não compartilhe sem evidências científicas renomadas.</p>
+            </div>
+          </div>
+
+          <!-- Imagem / Dica -->
+          <div class="glass hint reveal">
+            <strong>Verifique imagens e vídeos:</strong>
+            <ul>
+              <li>Use buscas reversas (Google Imagens, TinEye, Yandex) para checar origem.</li>
+              <li>Verifique metadados quando possível (data/locação).</li>
+              <li>Tenha cuidado com montagens e cortes de contexto em vídeos.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOAS PRÁTICAS -->
+      <section id="boas-praticas" class="section" aria-labelledby="boas-title">
+        <div class="container">
+          <div class="centered">
+            <div class="mini-badge orange">✔️ Boas Práticas</div>
+            <h2 id="boas-title" class="section-title">Como Evitar <span class="gradient-text">Propagar</span> Fake News</h2>
+            <p class="lead">Aplique essas atitudes simples sempre que receber uma notícia antes de compartilhar.</p>
+          </div>
+
+          <div class="cards-row">
+            <article class="card glass reveal">
+              <div class="card-icon circle yellow">👁️</div>
+              <h3>Não Compartilhe Sem Verificar</h3>
+              <p>Leia a matéria inteira, não apenas o título. Verifique se há data, autor e fonte citada.</p>
+              <div class="tip">Dica: Se parece bom demais para ser verdade, provavelmente é falso.</div>
+            </article>
+
+            <article class="card glass reveal">
+              <div class="card-icon circle orange">⚠️</div>
+              <h3>Questione Antes de Acreditar</h3>
+              <p>Pergunte: quem escreveu? Qual o objetivo? Há conflito de interesse? Há provas ou apenas opiniões?</p>
+              <div class="tip">Dica: Desconfie de informações que despertam emoções fortes.</div>
+            </article>
+
+            <article class="card glass reveal">
+              <div class="card-icon circle yellow">🔗</div>
+              <h3>Promova Fontes Confiáveis</h3>
+              <p>Compartilhe reportagens com fontes identificadas, estudos revisados por pares ou comunicados oficiais.</p>
+              <div class="tip">Dica: Inclua links para fontes originais ao compartilhar.</div>
+            </article>
+          </div>
+
+          <div class="checklist glass reveal" aria-hidden="false">
+            <h3>⚡ Checklist Rápido Antes de Compartilhar</h3>
+            <ol class="checklist-ol">
+              <li><strong>Verifique a fonte:</strong> site confiável? autor identificado?</li>
+              <li><strong>Leia além do título:</strong> o conteúdo corresponde ao título?</li>
+              <li><strong>Confira a data:</strong> notícia antiga sendo reapresentada como atual?</li>
+              <li><strong>Procure outros veículos:</strong> grande veículos e fact-checkers confirmam?</li>
+              <li><strong>Use ferramentas:</strong> busca reversa de imagem, checadores e relatórios oficiais.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- FERRAMENTAS -->
+      <section id="ferramentas" class="section" aria-labelledby="ferramentas-title">
+        <div class="container">
+          <div class="centered">
+            <div class="mini-badge blue">🧰 Ferramentas</div>
+            <h2 id="ferramentas-title" class="section-title">Ferramentas Úteis para Checagem</h2>
+            <p class="lead">Links rápidos e como usá-los.</p>
+          </div>
+
+          <div class="tools-grid reveal">
+            <div class="tool card glass">
+              <h4>Aos Fatos</h4>
+              <p>Checagens e explicações sobre publicações que circulam no Brasil — use para confirmar alegações políticas e de saúde.</p>
+              <a class="link" href="https://www.aosfatos.org/" target="_blank" rel="noopener">Visitar Aos Fatos →</a>
+            </div>
+
+            <div class="tool card glass">
+              <h4>Agência Lupa</h4>
+              <p>Verificações jornalísticas com metodologias claras — ótima para fatos do cotidiano e políticos.</p>
+              <a class="link" href="https://lupa.uol.com.br/" target="_blank" rel="noopener">Visitar Lupa →</a>
+            </div>
+
+            <div class="tool card glass">
+              <h4>Google Imagens / TinEye</h4>
+              <p>Faça busca reversa para localizar origem de fotos; detecta se a imagem já circula há anos.</p>
+              <a class="link" href="https://images.google.com/" target="_blank" rel="noopener">Buscar imagem →</a>
+            </div>
+
+            <div class="tool card glass">
+              <h4>Wayback Machine</h4>
+              <p>Verifique versões antigas de páginas e confirme se uma manchete foi alterada no tempo.</p>
+              <a class="link" href="https://web.archive.org/" target="_blank" rel="noopener">Wayback →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXEMPLOS -->
+      <section id="exemplos" class="section" aria-labelledby="exemplos-title">
+        <div class="container">
+          <div class="centered">
+            <div class="mini-badge red">⚠️ Casos Reais</div>
+            <h2 id="exemplos-title" class="section-title">Exemplos de <span class="gradient-text">Fake News</span> Desmentidas</h2>
+            <p class="lead">Aprenda com casos reais e como foram verificados.</p>
+          </div>
+
+          <div class="example-list reveal" role="list">
+            <!-- Caso 1 -->
+            <article class="case card glass" role="listitem">
+              <div class="case-header">
+                <div class="case-badge">Caso 1</div>
+                <h3>Fake News sobre COVID-19</h3>
+              </div>
+
+              <div class="case-body">
+                <div class="case-fake glass red">
+                  <strong>❌ A FAKE NEWS</strong>
+                  <p>"Chá de erva-doce cura COVID-19"</p>
+                  <small><strong>Origem:</strong> Mensagens em grupos de WhatsApp (2020)</small>
+                </div>
+
+                <div class="case-true glass green">
+                  <strong>✔️ A VERDADE</strong>
+                  <p>Não há evidência científica de que qualquer chá cure COVID-19; órgão de saúde pública recomenda vacinas e medidas comprovadas.</p>
+                  <small><strong>Fontes:</strong> OMS, Ministério da Saúde, veículos de fact-check.</small>
+                </div>
+              </div>
+            </article>
+
+            <!-- Caso 2 -->
+            <article class="case card glass" role="listitem">
+              <div class="case-header">
+                <div class="case-badge">Caso 2</div>
+                <h3>Rumor sobre urna eletrônica</h3>
+              </div>
+
+              <div class="case-body">
+                <div class="case-fake glass red">
+                  <strong>❌ A FAKE NEWS</strong>
+                  <p>"Urnas eletrônicas são facilmente hackeáveis"</p>
+                </div>
+
+                <div class="case-true glass green">
+                  <strong>✔️ A VERDADE</strong>
+                  <p>Urnas passam por auditorias e testes. Alegações precisam ser comprovadas por relatórios técnicos independentes.</p>
+                  <small><strong>Fontes:</strong> TSE, relatórios de auditoria.</small>
+                </div>
+              </div>
+            </article>
+
+            <!-- Caso 3 -->
+            <article class="case card glass" role="listitem">
+              <div class="case-header">
+                <div class="case-badge">Caso 3</div>
+                <h3>Teoria da conspiração sobre vacinas</h3>
+              </div>
+
+              <div class="case-body">
+                <div class="case-fake glass red">
+                  <strong>❌ A FAKE NEWS</strong>
+                  <p>"Vacinas contêm microchips"</p>
+                </div>
+
+                <div class="case-true glass green">
+                  <strong>✔️ A VERDADE</strong>
+                  <p>Não existem microchips em vacinas. Alegações são teorias sem evidência e refutadas por especialistas.</p>
+                  <small><strong>Fontes:</strong> Anvisa, Butantan, estudos científicos.</small>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre" class="section" aria-labelledby="sobre-title">
+        <div class="container about">
+          <div class="centered">
+            <div class="mini-badge blue">📚 Nossa Missão</div>
+            <h2 id="sobre-title" class="section-title">Sobre o <span class="gradient-text">Combate a Fake News</span></h2>
+            <p class="lead">Somos uma iniciativa educativa que promove literacia digital e ferramentas práticas para reduzir a desinformação.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="card glass">
+              <h4>Educação</h4>
+              <p>Capacitando cidadãos com ferramentas práticas e verificáveis.</p>
+            </div>
+            <div class="card glass">
+              <h4>Proteção</h4>
+              <p>Defendendo a verdade com informação baseada em evidências.</p>
+            </div>
+            <div class="card glass">
+              <h4>Comunidade</h4>
+              <p>Fomentando o compartilhamento responsável e a checagem colaborativa.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer" role="contentinfo">
+        <div class="container">
+          <div class="footer-grid">
+            <div>
+              <h4>Combate a Fake News</h4>
+              <p>Promovendo verificação de informações e combatendo desinformação online.</p>
+            </div>
+            <div>
+              <h4>Ferramentas</h4>
+              <ul>
+                <li><a href="https://www.aosfatos.org/" target="_blank" rel="noopener">Aos Fatos</a></li>
+                <li><a href="https://lupa.uol.com.br/" target="_blank" rel="noopener">Agência Lupa</a></li>
+                <li><a href="https://www.e-farsas.com/" target="_blank" rel="noopener">E-farsas</a></li>
+                <li><a href="https://images.google.com/" target="_blank" rel="noopener">Busca reversa de imagens</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Contato</h4>
+              <p>Email: <a href="mailto:contato@combateaofakenews.com.br">contato@combateaofakenews.com.br</a></p>
+              <p class="small-muted">Se você tem uma checagem, envie material para análise.</p>
+            </div>
+          </div>
+
+          <div class="copyright">
+            © 2024 Combate a Fake News. Todos os direitos reservados.
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
